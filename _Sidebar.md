@@ -26,4 +26,4 @@
   - [[API Reference|API Reference]]
   - [[시스템 아키텍처 구조도|아키텍처 구조]]
 
-- [[License|라이선스]]
+
