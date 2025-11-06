@@ -20,7 +20,6 @@
 - 배포 / 실행
   - [[빠른 실행 안내|빠른 실행]]
   - [[설치 & 환경설정|설치 및 환경설정]]
-  - [[Troubleshooting|문제 해결]]
 
 - 개발자 문서
   - [[API Reference|API Reference]]
